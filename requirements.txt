@@ -1,0 +1,41 @@
+# Neural Vision OS - Enterprise Pro
+# Requirements File
+# Install using: pip install -r requirements.txt
+
+# Core Framework
+streamlit>=1.28.0
+
+# AI/ML Models
+ultralytics>=8.0.0
+transformers>=4.35.0
+torch>=2.0.0
+pillow>=10.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Audio & Translation
+gtts>=2.4.0
+deep-translator>=1.11.0
+
+# Data & Analytics
+pandas>=2.0.0
+plotly>=5.17.0
+
+# Database
+# sqlite3 is built-in with Python, no install needed
+
+# Optional: For GPU acceleration (if available)
+# torch-cuda>=2.0.0  # Uncomment if using NVIDIA GPU
+
+# Installation Notes:
+# 1. Basic install: pip install -r requirements.txt
+# 2. For GPU support: Install CUDA toolkit first
+# 3. For Mac M1/M2: Use torch with MPS backend
+# 4. Minimum Python version: 3.8+
+
+# Tested Versions:
+# Python 3.10.12
+# CUDA 11.8 (optional)
+# Windows 10/11, Ubuntu 20.04+, macOS 12+

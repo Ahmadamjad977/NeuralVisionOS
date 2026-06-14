@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+neural_vision_pro.db
+speech.mp3
+yolov8s.pt
